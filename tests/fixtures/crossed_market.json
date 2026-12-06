@@ -1,0 +1,17 @@
+{
+  "as_of": "2026-12-06T15:00:00+00:00",
+  "expected_state": "blocked",
+  "expected_codes": ["CROSSED_MARKET"],
+  "contract": {
+    "symbol": "AAPL261218C00200000",
+    "underlying": "AAPL",
+    "option_type": "call",
+    "strike": 200.0,
+    "expiry": "2026-12-18",
+    "bid": 5.80,
+    "ask": 5.50,
+    "last": 5.60,
+    "underlying_price": 204.0,
+    "quote_time": "2026-12-06T14:59:00+00:00"
+  }
+}

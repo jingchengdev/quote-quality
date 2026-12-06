@@ -1,0 +1,13 @@
+{
+  "as_of": "2026-12-06T15:00:00+00:00",
+  "expected_state": "blocked",
+  "expected_codes": ["MISSING_REQUIRED"],
+  "contract": {
+    "symbol": "AAPL261218C00200000",
+    "underlying": "AAPL",
+    "option_type": "call",
+    "expiry": "2026-12-18",
+    "bid": 5.40,
+    "ask": 5.60
+  }
+}
