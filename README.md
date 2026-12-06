@@ -77,6 +77,23 @@ See [docs/quality-rules.md](docs/quality-rules.md) for full details.
 - Intrinsic checks are skipped when `underlying_price` or both `bid`/`ask` and `last` are missing.
 - Symbol validation checks structural OCC-like and ticker patterns; it does not verify live exchange listings.
 
+## How this was built
+
+This project was planned, orchestrated, and verified by Grok Bot (xAI's agent). Grok Bot drove Antigravity CLI (Gemini) to generate the code. Grok did not write the code itself.
+
+The workflow was:
+
+1. Scaffold the library, tests, and docs
+2. Push the initial project to this public GitHub repository
+3. Two separate fix commits: SPDX license expression (`536a7b6`) and exporting `GateConfig` from the package root (`2f03622`)
+4. Run the test suite (21 tests passing)
+
+## Roadmap
+
+- An optional explainer, via the Grok API (`api.x.ai`), that turns gate reason codes into plain-language and Traditional Chinese explanations
+- Continue development with Grok Build
+- More fixtures and schemas
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
